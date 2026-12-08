@@ -239,21 +239,17 @@
             </fieldset>
 
             <!-- Skicka formuläret -->
-            <button
-              class="contact-form__submit"
-              type="submit"
-              data-js-action="submitted-form"
-              data-information-after-submit="Tack för visat intresse"
-            >
-              Skicka
-            </button>
-          </fieldset>
 
-          <p
-            class="contact-form__feedback"
-            data-js-target="submit-answer"
-            aria-live="polite"
-          ></p>
+            <!-- Tidigare JavaScript-koppling:
+                 data-js-action="submitted-form"
+                 data-information-after-submit="Tack för visat intresse"
+                 Borttagen eftersom formuläret numera hanteras av PHP. -->
+            <button class="contact-form__submit" type="submit">Skicka</button>
+          </fieldset>
+          <!--likaså kommenterar vi bort
+          data-js-target="submit-answer"
+          -->
+          <p class="contact-form__feedback" aria-live="polite"></p>
         </form>
       </section>
     </main>
