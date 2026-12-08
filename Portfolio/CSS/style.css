@@ -18,52 +18,52 @@
    HEADER
 */
 
-.header {
+.site-header {
 }
 
 .header__homepage-link {
 }
 
-.header__title {
+.site-header__title {
 }
 
-.header__intro {
+.site-header__intro {
 }
 
 /* 
    NAVIGATION
  */
 
-.nav {
+.main-nav {
 }
 
-.nav__list {
+.main-nav__list {
 }
 
-.nav__item {
+.main-nav__item {
   margin: 1rem;
 }
 
-.nav__link {
+.main-nav__link {
 }
 
 /* 
    OM MIG
 */
 
-.about-me {
+.profile {
 }
 
-.about-me__title {
+.profile__title {
 }
 
-.about-me__text {
+.profile__description {
 }
 
-.about-me__figure {
+.profile__image {
 }
 
-.about-me__caption {
+.profile__caption {
 }
 
 /* 
@@ -76,7 +76,7 @@
 .contact__title {
 }
 
-.contact__text {
+.contact__description {
 }
 
 /* 
@@ -95,7 +95,7 @@
 .contact-form {
 }
 
-.contact-form__fieldset {
+.contact-form__field {
 }
 
 .contact-form__legend {
@@ -119,10 +119,10 @@
 .contact-form__radio {
 }
 
-.contact-form__submit {
+.contact-form__button {
 }
 
-.contact-form__answer {
+.contact-form__feedback {
 }
 
 /* 
@@ -216,14 +216,14 @@
    FOOTER
 */
 
-.footer {
+.site-footer {
 }
 
-.footer__text {
+.site-footer__description {
 }
 
-.footer__mailto {
+.site-footer__address {
 }
 
-.footer__mailto-link {
+.site-footer__link {
 }
