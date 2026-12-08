@@ -14,7 +14,9 @@
 
   <body>
     <!-- Skip-länk för tangentbordsnavigering -->
-    <a href="#main-content" id="skip-link">Hoppa till huvudinnehåll</a>
+    <a href="#main-content" id="skip-link" class="skip-link"
+      >Hoppa till huvudinnehåll</a
+    >
 
     <header class="site-header">
       <h1 class="site-header__title">Min portfolio</h1>
@@ -68,7 +70,7 @@
 
         <figure class="profile__image">
           <img
-            src="./Portfolio/Bilder/Gemini_Generated_Image_Mr.B.jpeg"
+            src="./Bilder/Gemini_Generated_Image_Mr.B.jpeg"
             alt="AI-genererad illustration av en mystisk man, skapad med Google Gemini (2026)."
             width="400"
             height="300"
@@ -138,7 +140,7 @@
           <fieldset class="contact-form__group">
             <legend class="contact-form__group-title">
               Välj inom vilket eller vilka kodspråk du vill få fler
-              projekte­xempel från:
+              projektexempel från:
             </legend>
 
             <p class="contact-form__option">
@@ -186,7 +188,7 @@
 
           <!-- Ämnesområde -->
           <p class="contact-form__field">
-            <label class="contact-form__label" for="contact-subject">
+            <label class="contact-form__description" for="contact-subject">
               Vilken information är du intresserad av?
             </label>
 
@@ -204,10 +206,7 @@
 
           <!-- Fritext -->
           <p class="contact-form__field">
-            <label
-              class="contact-form__label contact-form__label--hide"
-              for="contact-info"
-            >
+            <label class="contact-form__description" for="contact-info">
               Beskriv vad du mer skulle vilja veta:
             </label>
 
@@ -256,7 +255,15 @@
           </fieldset>
 
           <!-- Skicka formuläret -->
+
+          <!-- Tidigare JavaScript-koppling:
+         data-js-action="submitted-form"
+         data-information-after-submit="Tack för visat intresse"
+         Borttagen eftersom formuläret numera hanteras av PHP. -->
           <button class="contact-form__submit" type="submit">Skicka</button>
+          <!-- Tidigare JavaScript-koppling:
+         data-js-target="submit-answer"
+         Borttagen eftersom formuläret numera hanteras av PHP. -->
 
           <!-- Plats för återkoppling från PHP -->
           <p class="contact-form__feedback" aria-live="polite"></p>
