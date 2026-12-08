@@ -133,8 +133,17 @@
    margin: 0;
    width: 100%;
 }
+.about-me__figure img {
+   display: block;
+   width: 100%;
+   height: auto; 
+   border-radius: 12px;
+}
 
 .about-me__caption {
+   margin-top: 0.5rem;
+   font-size: 0.875rem;
+   color:#555555; 
 }
 
 /* 
