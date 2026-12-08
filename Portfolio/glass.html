@@ -17,24 +17,26 @@
         >Tillbaka till startsidan</a
       >
       <h1 class="site-header__title">Glass!</h1>
-      <p>
+      <p class="site-header__intro">
         Jag anser att det alltid är viktigt att sätta undan någon minut för att
         ha roligt i vardagen, därav har jag skapat denna sida som komplement
         till min portfölj!
       </p>
     </header>
     <main>
-      <section class="glass">
-        <h2 class="glass__intro">Vilken är min favoritglass tror du?</h2>
-        <ul class="glass__list">
-          <li class="glass__item">Pistageglass</li>
-          <li class="glass__item">Vaniljglass</li>
-          <li class="glass__item">Citronsorbet</li>
+      <section class="favorite-ice-cream">
+        <h2 class="favorite-ice-cream__title">
+          Vilken är min favoritglass tror du?
+        </h2>
+        <ul class="favorite-ice-cream__list">
+          <li class="favorite-ice-cream__item">Pistageglass</li>
+          <li class="favorite-ice-cream__item">Vaniljglass</li>
+          <li class="favorite-ice-cream__item">Citronsorbet</li>
         </ul>
 
         <!-- js-knapp (action/data. Text ska tillkomma om/när man trycker på knappen)-->
         <button
-          class="glass__button glass__button--mine"
+          class="favorite-ice-cream__button favorite-ice-cream__button--mine"
           type="button"
           data-js-action="show-favorite-icecream"
           data-favorite-icecream="Pistageglass"
@@ -44,15 +46,15 @@
 
         <!-- TARGET - den tillkomna texten från js tillkommer i en annars tom p-->
         <p
-          class="glass__answer"
+          class="favorite-ice-cream__feedback"
           data-js-target="favorite-icecream-answer"
           aria-live="polite"
         ></p>
 
         <!-- js-knapp2 (action/data. Text ska tillkomma om/när man trycker på knappen)-->
-        <h2 class="glass__intro">Vilken är DIN favoritglass?</h2>
+        <h2 class="favorite-ice-cream__title">Vilken är DIN favoritglass?</h2>
         <button
-          class="glass__button glass__button--your"
+          class="favorite-ice-cream__button favorite-ice-cream__button--your"
           type="button"
           data-js-action="show-your-favorite-icecream"
           data-your-favorite-icecream="Pistageglass"
@@ -62,7 +64,7 @@
 
         <!-- TARGET - den tillkomna texten från js tillkommer i en annars tom p-->
         <p
-          class="glass__answer"
+          class="favorite-ice-cream__feedback"
           data-js-target="your-favorite-icecream-answer"
           aria-live="polite"
         ></p>
