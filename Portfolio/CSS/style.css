@@ -1,8 +1,13 @@
 *,
 *::before,
 *::after {
+   /* gör så att webbläsaren räknar ut storleken (inkludera padding och border i elementets angivna bredd*/
+   box-sizing: border-box;
 }
 :root {
+   font-family: Arial, Helvetica, sans-serif;
+   color: #333333;
+   background-color: #FFFFFF
 }
 
 #skip-link {
