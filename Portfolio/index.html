@@ -89,10 +89,8 @@
         </p>
 
         <form class="contact-form" action="controller.php" method="post">
-          <fieldset class="contact-form__field">
-            <legend class="contact-form__legend">Fyll i nedanstående</legend>
-
-            <!-- Namn -->
+          <!-- Namn -->
+          <p class="contact-form__field">
             <label class="contact-form__label" for="contact-name">
               Namn:
             </label>
@@ -104,8 +102,10 @@
               name="name"
               autocomplete="name"
             />
+          </p>
 
-            <!-- Telefon -->
+          <!-- Telefon -->
+          <p class="contact-form__field">
             <label class="contact-form__label" for="contact-telefon">
               Telefon:
             </label>
@@ -117,8 +117,10 @@
               name="telefon"
               autocomplete="tel"
             />
+          </p>
 
-            <!-- E-post -->
+          <!-- E-post -->
+          <p class="contact-form__field">
             <label class="contact-form__label" for="contact-email">
               E-postadress:
             </label>
@@ -130,14 +132,16 @@
               name="email"
               autocomplete="email"
             />
+          </p>
 
-            <!-- Programmeringsspråk -->
-            <fieldset class="contact-form__field">
-              <legend class="contact-form__legend">
-                Välj inom vilket/vilka kodspråk du vill få fler projekt-exempel
-                från:
-              </legend>
+          <!-- Programmeringsspråk -->
+          <fieldset class="contact-form__group">
+            <legend class="contact-form__group-title">
+              Välj inom vilket eller vilka kodspråk du vill få fler
+              projekte­xempel från:
+            </legend>
 
+            <p class="contact-form__option">
               <input
                 class="contact-form__checkbox"
                 type="checkbox"
@@ -145,10 +149,13 @@
                 name="languages[]"
                 value="JavaScript"
               />
+
               <label class="contact-form__label" for="contact-checkbox__js">
                 JavaScript
               </label>
+            </p>
 
+            <p class="contact-form__option">
               <input
                 class="contact-form__checkbox"
                 type="checkbox"
@@ -156,10 +163,13 @@
                 name="languages[]"
                 value="Python"
               />
+
               <label class="contact-form__label" for="contact-checkbox__py">
                 Python
               </label>
+            </p>
 
+            <p class="contact-form__option">
               <input
                 class="contact-form__checkbox"
                 type="checkbox"
@@ -167,18 +177,17 @@
                 name="languages[]"
                 value="PHP"
               />
+
               <label class="contact-form__label" for="contact-checkbox__php">
                 PHP
               </label>
-            </fieldset>
+            </p>
+          </fieldset>
 
-            <!-- Ämnesområde -->
-            <h3 class="contact-form__title">
-              Vilken information är du intresserad av?
-            </h3>
-
+          <!-- Ämnesområde -->
+          <p class="contact-form__field">
             <label class="contact-form__label" for="contact-subject">
-              Välj ett område
+              Vilken information är du intresserad av?
             </label>
 
             <select
@@ -191,69 +200,66 @@
               <option value="Loopar">Loopar</option>
               <option value="Debugging">Debugging</option>
             </select>
+          </p>
 
-            <!-- Information -->
-            <h3 class="contact-form__title">
+          <!-- Fritext -->
+          <p class="contact-form__field">
+            <label
+              class="contact-form__label contact-form__label--hide"
+              for="contact-info"
+            >
               Beskriv vad du mer skulle vilja veta:
-            </h3>
-
-            <label class="contact-form__label--hide" for="contact-info">
-              Fyll i textrutan:
             </label>
 
             <textarea
-              rows="5"
-              cols="50"
               class="contact-form__input"
               id="contact-info"
               name="info"
+              rows="5"
+              cols="50"
             ></textarea>
+          </p>
 
-            <!-- Kontaktmetod -->
-            <fieldset class="contact-form__field">
-              <legend class="contact-form__legend">
-                Hur vill du bli kontaktad?
-              </legend>
+          <!-- Kontaktmetod -->
+          <fieldset class="contact-form__group">
+            <legend class="contact-form__group-title">
+              Hur vill du bli kontaktad?
+            </legend>
 
+            <p class="contact-form__option">
               <input
-                type="radio"
                 class="contact-form__radio"
+                type="radio"
                 id="contact-method-email"
                 name="contact-method"
                 value="E-post"
               />
+
               <label class="contact-form__label" for="contact-method-email">
                 E-post
               </label>
+            </p>
 
+            <p class="contact-form__option">
               <input
-                type="radio"
                 class="contact-form__radio"
+                type="radio"
                 id="contact-method-phone"
                 name="contact-method"
                 value="Telefon"
               />
+
               <label class="contact-form__label" for="contact-method-phone">
                 Telefon
               </label>
-            </fieldset>
-
-            <!-- Skicka formuläret -->
-            <button
-              class="contact-form__submit"
-              type="submit"
-              data-js-action="submitted-form"
-              data-information-after-submit="Tack för visat intresse"
-            >
-              Skicka
-            </button>
+            </p>
           </fieldset>
 
-          <p
-            class="contact-form__feedback"
-            data-js-target="submit-answer"
-            aria-live="polite"
-          ></p>
+          <!-- Skicka formuläret -->
+          <button class="contact-form__submit" type="submit">Skicka</button>
+
+          <!-- Plats för återkoppling från PHP -->
+          <p class="contact-form__feedback" aria-live="polite"></p>
         </form>
       </section>
     </main>
