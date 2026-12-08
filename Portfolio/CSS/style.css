@@ -102,7 +102,7 @@
 
 .about-me {
    display: grid;
-   grid-template-columns: minmax (0, 1fr) minmax (220px, 0.8fr);
+   grid-template-columns: 1fr 0.8fr;
    gap: 2rem; 
    align-items:center;
 
@@ -127,7 +127,7 @@
 }
 
 .about-me__figure {
-   grid-column: 1;
+   grid-column: 2;
    grid-row: 1/ span 4; 
 
    margin: 0;
@@ -162,15 +162,6 @@
 /* 
    KONTAKTFORMULÄR
 */
-.contact-form__error {
-  color: red;
-}
-
-.contact-form__error-summary {
-  border: 1px solid red;
-  padding: 1rem;
-  margin-bottom: 1rem;
-}
 
 .contact-form {
 }
