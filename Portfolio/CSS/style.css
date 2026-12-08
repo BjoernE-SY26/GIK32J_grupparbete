@@ -151,12 +151,19 @@
  */
 
 .contact {
+   max-width: 800px;
+   margin: 3rem auto;
+   padding: 2rem;
 }
 
 .contact__title {
+   margin-bottom: 1rem;
+   color: #202B3A
 }
 
 .contact__text {
+   line-height: 1.6;
+   margin-bottom: 2rem;
 }
 
 /* 
@@ -164,12 +171,26 @@
 */
 
 .contact-form {
+   display: flex;
+   flex-direction: column;
+   gap: 1.5rem;
 }
 
 .contact-form__fieldset {
+   display: flex;
+   flex-direction: column;
+   gap: 0.75rem;
+
+   border: 1px solid #D1D3DB;
+   border-radius: 8px;
+   padding: 1.5rem;
+
 }
 
 .contact-form__legend {
+   font-weight: bold;
+   color:#202B3A;
+   padding: 0 0.5rem;
 }
 
 .contact-form__label {
