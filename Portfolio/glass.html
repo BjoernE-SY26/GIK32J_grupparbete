@@ -13,7 +13,7 @@
   </head>
   <body>
     <header class="site-header">
-      <a class="site-header__homepage-link" href="index.html"
+      <a class="site-header__home-link" href="index.html"
         >Tillbaka till startsidan</a
       >
       <h1 class="site-header__title">Glass!</h1>
@@ -24,19 +24,19 @@
       </p>
     </header>
     <main>
-      <section class="favorite-ice-cream">
-        <h2 class="favorite-ice-cream__title">
+      <section class="ice-cream-panel">
+        <h2 class="ice-cream-panel__title">
           Vilken är min favoritglass tror du?
         </h2>
-        <ul class="favorite-ice-cream__list">
-          <li class="favorite-ice-cream__item">Pistageglass</li>
-          <li class="favorite-ice-cream__item">Vaniljglass</li>
-          <li class="favorite-ice-cream__item">Citronsorbet</li>
+        <ul class="ice-cream-panel__options">
+          <li>Pistageglass</li>
+          <li>Vaniljglass</li>
+          <li>Citronsorbet</li>
         </ul>
 
         <!-- js-knapp (action/data. Text ska tillkomma om/när man trycker på knappen)-->
         <button
-          class="favorite-ice-cream__action favorite-ice-cream__action--mine"
+          class="ice-cream-panel__action ice-cream-panel__action--mine"
           type="button"
           data-js-action="show-favorite-icecream"
           data-favorite-icecream="Pistageglass"
@@ -46,15 +46,15 @@
 
         <!-- TARGET - den tillkomna texten från js tillkommer i en annars tom p-->
         <p
-          class="favorite-ice-cream__feedback"
+          class="ice-cream-panel__feedback"
           data-js-target="favorite-icecream-answer"
           aria-live="polite"
         ></p>
 
         <!-- js-knapp2 (action/data. Text ska tillkomma om/när man trycker på knappen)-->
-        <h2 class="favorite-ice-cream__title">Vilken är DIN favoritglass?</h2>
+        <h2 class="ice-cream-panel__title">Vilken är DIN favoritglass?</h2>
         <button
-          class="favorite-ice-cream__action favorite-ice-cream__action--your"
+          class="ice-cream-panel__action ice-cream-panel__action--your"
           type="button"
           data-js-action="show-your-favorite-icecream"
           data-your-favorite-icecream="Pistageglass"
@@ -64,7 +64,7 @@
 
         <!-- TARGET - den tillkomna texten från js tillkommer i en annars tom p-->
         <p
-          class="favorite-ice-cream__feedback"
+          class="ice-cream-panel__feedback"
           data-js-target="your-favorite-icecream-answer"
           aria-live="polite"
         ></p>

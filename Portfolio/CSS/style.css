@@ -21,7 +21,7 @@
 .site-header {
 }
 
-.site-header__homepage-link {
+.site-header__home-link {
 }
 
 .site-header__title {
@@ -182,28 +182,25 @@
    GLASS html-sida
 */
 
-.favorite-ice-cream {
+.ice-cream-panel {
 }
 
-.favorite-ice-cream__title {
+.ice-cream-panel__title {
 }
 
-.favorite-ice-cream__list {
+.ice-cream-panel__options {
 }
 
-.favorite-ice-cream__item {
+.ice-cream-panel__action {
 }
 
-.favorite-ice-cream__action {
+.ice-cream-panel__action--mine {
 }
 
-.favorite-ice-cream__action--mine {
+.ice-cream-panel__action--your {
 }
 
-.favorite-ice-cream__action--your {
-}
-
-.favorite-ice-cream__feedback {
+.ice-cream-panel__feedback {
 }
 
 /* 
@@ -217,9 +214,6 @@
 }
 
 .site-footer__address {
-}
-
-.site-footer__link {
 }
 
 .site-footer__mail-link {
