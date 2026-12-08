@@ -101,15 +101,37 @@
 */
 
 .about-me {
+   display: grid;
+   grid-template-columns: minmax (0, 1fr) minmax (220px, 0.8fr);
+   gap: 2rem; 
+   align-items:center;
+
+   max-width: 1100px;
+   margin: 3rem auto; 
+   padding: 2rem;
+
+   background-color: #F3F3F6;
+   border-radius: 12px;
+
 }
 
 .about-me__title {
+   grid-column: 1;
+   margin: 0 0 1rem;
 }
 
 .about-me__text {
+   grid-column: 1;
+   margin: 0 0 1rem;
+   line-height: 1.6;
 }
 
 .about-me__figure {
+   grid-column: 1;
+   grid-row: 1/ span 4; 
+
+   margin: 0;
+   width: 100%;
 }
 
 .about-me__caption {
