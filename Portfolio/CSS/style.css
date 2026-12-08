@@ -5,13 +5,13 @@
 :root {
 }
 
-#skip-link {
+.skip-link {
   position: absolute;
   top: -100px;
   left: 10px;
 }
 
-#skip-link:focus {
+.skip-link:focus {
   top: 10px;
 }
 /* 
@@ -119,7 +119,7 @@
 .contact-form__radio {
 }
 
-.contact-form__button {
+.contact-form__submit {
 }
 
 .contact-form__feedback {
@@ -225,5 +225,5 @@
 .site-footer__address {
 }
 
-.site-footer__link {
+.site-footer__mail-link {
 }
