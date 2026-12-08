@@ -221,10 +221,10 @@
 
 }
 
-.contact-form__title {
-}
-
+.contact-form__title,
 .contact-form__checkbox {
+   margin-right: 0.5rem;
+   accent-color: #3b82f6;
 }
 
 .contact-form__radio {
