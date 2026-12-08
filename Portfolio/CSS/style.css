@@ -295,3 +295,17 @@
 
 .footer__mailto-link {
 }
+
+/* Responsivitet, anpassa för mobil.*/
+@media (max-width: 700px) {
+   .about-me{
+      grid-template-columns: 1fr;;
+   }
+
+   .about-me__figure { 
+      grid-column: 1; 
+      grid-row: auto;
+      max-width: 400px;
+      margin: 0 auto;
+   }
+}
