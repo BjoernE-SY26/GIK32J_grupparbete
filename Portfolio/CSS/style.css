@@ -21,7 +21,7 @@
 .site-header {
 }
 
-.header__homepage-link {
+.site-header__homepage-link {
 }
 
 .site-header__title {
@@ -98,19 +98,22 @@
 .contact-form__field {
 }
 
-.contact-form__legend {
-}
-
 .contact-form__label {
 }
 
-.contact-form__label--hide {
+.contact-form__description {
 }
 
 .contact-form__input {
 }
 
-.contact-form__title {
+.contact-form__group {
+}
+
+.contact-form__group-title {
+}
+
+.contact-form__option {
 }
 
 .contact-form__checkbox {
@@ -129,87 +132,78 @@
    KOMPETENSER- html-sida – TABELL
 */
 
-.table {
+.qualifications {
 }
 
-.table__intro {
+.qualifications__intro {
 }
 
-.table__table {
+.qualifications__overview {
 }
 
-.table__title {
+.qualifications__title {
 }
 
-.table__head {
+.qualifications__category {
 }
 
-.table__row {
+.qualifications__content {
 }
 
-.table__header {
+.qualifications__list {
 }
 
-.table__body {
-}
-
-.table__content {
-}
-
-.table__list {
-}
-
-.table__item {
+.qualifications__item {
 }
 
 /* 
    PROJEKT -html-sida
 */
 
-.projectcard {
+.project-overview {
 }
 
-.projectcard__intro {
+.project-overview__intro {
 }
 
-.projectcard__article {
+.project-card {
 }
 
-.projectcard__title {
+.project-card__title {
 }
 
-.projectcard__text {
+.project-card__description {
 }
 
-.projectcard__link {
+.project-card__link {
 }
 
 /* 
    GLASS html-sida
 */
 
-.glass {
+.favorite-ice-cream {
 }
 
-.glass__intro {
+.favorite-ice-cream__title {
 }
 
-.glass__list {
+.favorite-ice-cream__list {
 }
 
-.glass__item {
+.favorite-ice-cream__item {
 }
 
-.glass__button {
+.favorite-ice-cream__action {
 }
 
-.glass__button--mine {
+.favorite-ice-cream__action--mine {
 }
 
-.glass__button--your {
+.favorite-ice-cream__action--your {
 }
 
-.glass__answer {
+.favorite-ice-cream__feedback {
 }
 
 /* 
@@ -223,6 +217,9 @@
 }
 
 .site-footer__address {
+}
+
+.site-footer__link {
 }
 
 .site-footer__mail-link {
