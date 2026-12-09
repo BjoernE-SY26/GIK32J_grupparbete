@@ -1,58 +1,68 @@
-const showFavoritglassButton = document.querySelector(
-  '[data-js-action="show-favoritglass"]',
-); //min action - button i html som läggs i den nya konstanta variabeln
+// Samlar funktionerna (actions) som ska köras när användaren klickar.
+const actions = {
+  //Action: visa min favoritglass.
+  //button: knappen som klickades (skickas med).
+  "show-favorite-icecream"(button) {
+    //Data:
+    const favoriteIcecream = button.dataset.favoriteIcecream;
+    //Target:
+    const answer = document.querySelector(
+      '[data-js-target="favorite-icecream-answer"]',
+    );
 
-const favoritglassAnswer = document.querySelector(
-  '[data-js-target="favoritglass-answer"]',
-); //letar upp vart min target är i html, och lägger detta i en konst-variabel
+    // Visa resultatet i target (enligt ovan)
+    answer.textContent = "Min favoritglass är " + favoriteIcecream + "!";
+  },
 
-//if-sektionen gör så detta endast sker ifall glassknappen finns på sidan.
-if (showFavoritglassButton && favoritglassAnswer) {
-  //Eventlistenern gör så att js reagerar när denna knapp (min data-js-action), används.
-  showFavoritglassButton.addEventListener("click", function () {
-    const favoritglass = showFavoritglassButton.dataset.favoritglass;
+  //Action: din favoritglass!
+  //button: knappen som klickades (skickas med).
+  "show-your-favorite-icecream"(button) {
+    //Data:
+    const yourFavoriteIcecream = button.dataset.yourFavoriteIcecream;
+    //Target:
+    const answer = document.querySelector(
+      '[data-js-target="your-favorite-icecream-answer"]',
+    );
 
-    // TARGET - Visar nedanstående text + data där min 'target' ligger i html
-    favoritglassAnswer.textContent =
-      "Min favoritglass är " + favoritglass + "!";
-  });
-}
-
-const showDinFavoritglassButton = document.querySelector(
-  '[data-js-action="show-din-favoritglass"]',
-); //min action - button i html som läggs i den nya konstanta variabeln
-
-const dinFavoritglassAnswer = document.querySelector(
-  '[data-js-target="din-favoritglass-answer"]',
-); //letar upp vart min target är i html, och lägger detta i en konst-variabel
-
-//if-sektionen gör så detta endast sker ifall glassknappen finns på sidan.
-if (showDinFavoritglassButton && dinFavoritglassAnswer) {
-  //Eventlistenern gör så att js reagerar när denna knapp (min data-js-action), används.
-  showDinFavoritglassButton.addEventListener("click", function () {
-    const dinFavoritglass = showDinFavoritglassButton.dataset.dinFavoritglass;
-
-    // TARGET - Visar nedanstående text + data där min 'target' ligger i html
-    dinFavoritglassAnswer.textContent =
+    //Visa resultat i target (your-favorite-icecream-answer)
+    answer.textContent =
       "Det är ju självklart att din favoritglass också är " +
-      dinFavoritglass +
-      "! Det finns ingen annan glass som kan vara favoriten!";
-  });
-}
-
-//Submitt-knappen i index.html
-/*
-const showSubmitButton = document.querySelector(
-  '[data-js-action="submitted-form"]',
-);
-
-const submittedAwnser = document.querySelector(
-  '[data-js-target="submit-answer"]',
-);
-
-showSubmitButton.addEventListener("click", function () {
+      yourFavoriteIcecream +
+      "! Det finns ingen annan som kan vara favoriten!";
+  },
+  //Denna knapp är/hör till submit-knappen på index.html.
+  //Eftersom den numer dock nyttjas av PHP, är den bortkommenterad - ifall vi skulle vilja använda den igen någon gång i framtiden.
+  //Action: knappen på index.html som klickas
+  /*'submitted-form'(button) {
+//Data:
   const informationAfterSubmit =
-    showSubmitButton.dataset.informationAfterSubmit;
+    button.dataset.informationAfterSubmit;
+//Target:
+  const answer = document.querySelector(
+    '[data-js-target="submit-answer"]'
+  );
+//Visa resultat
+  answer.textContent = informationAfterSubmit;
+} */
+};
 
-  submittedAwnser.textContent = informationAfterSubmit;
-}); */
+/*
+  Gemensam event listener:
+  Lyssnar efter klick på hela dokumentet och hanterar
+  element som har attributet data-js-action.
+*/
+
+document.addEventListener("click", (event) => {
+  // Hittar närmaste element med attributet data-js-action.
+  const button = event.target.closest("[data-js-action]");
+
+  // Om inget sådant element hittas avslutas funktionen.
+  if (!button) return;
+
+  // Hämtar värdet från knappens data-js-action.
+  const actionName = button.dataset.jsAction;
+
+  // Använder värdet för att köra rätt funktion i actions-objektet.
+  // Skickar med knappen till funktionen.
+  actions[actionName](button);
+});
