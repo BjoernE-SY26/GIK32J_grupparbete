@@ -15,6 +15,7 @@
   --color-background-card: #03055e12;
   --color-hover: #93c5fd;
 
+  --space-none: 0;
   --space-small: 0, 5rem;
   --space-medium: 1rem;
   --space-large: 2rem;
