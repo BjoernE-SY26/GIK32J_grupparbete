@@ -187,7 +187,7 @@
 
   border: 1px solid #d1d3db;
   border-radius: 8px;
-  padding: 0, 5rem;
+  padding: 0.5rem;
 }
 
 .contact-form__group-title {
@@ -370,7 +370,7 @@
 
 .site-footer__mail-link:focus-visible {
   outline: 2px solid #ffffff;
-  outline-offset: 4x;
+  outline-offset: 4px;
 }
 
 /* Responsivitet, anpassa för mobil.*/
