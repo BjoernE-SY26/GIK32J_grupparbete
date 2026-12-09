@@ -347,15 +347,36 @@
 */
 
 .footer {
+   padding: 2rem 5%;
+   background-color: #202B3A;
+   color: #FFFFFF;
+   text-align: center;
 }
 
 .footer__text {
+   margin: 0;
+   line-height: 1.5;
 }
 
 .footer__mailto {
+   margin-top: 1rem;
+   font-style: normal;
 }
 
 .footer__mailto-link {
+   color: #93C5FD;
+   text-decoration: none;
+}
+
+.footer__mailto-link:hover{
+   color: #FFFFFF;
+   text-decoration: underline;
+}
+
+.footer__mailto-link:focus-visible{
+   outline: 2px solid #FFFFFF;
+   outline-offset: 4x;
+
 }
 
 /* Responsivitet, anpassa för mobil.*/
