@@ -95,6 +95,13 @@
   outline: 2px solid #ffffff;
   outline-offset: 4px;
 }
+
+.main-content {
+  display: grid;
+  grid-template-rows: auto auto;
+  gap: 2rem;
+}
+
 /* 
    OM MIG
 */
@@ -138,7 +145,7 @@
   border-radius: 12px;
 }
 
-.profile__caption {
+.profile__image-caption {
   margin-top: 0.5rem;
   font-size: 0.875rem;
   color: #555555;
@@ -208,11 +215,17 @@
 }
 
 .contact-form__input {
+  border: 3px solid #602fc8;
+  border-radius: 12px;
   width: 100%;
   padding: 0.75rem;
-  border: 1px;
-  border-radius: 6px;
+
   font: inherit;
+}
+
+.contact-form__input--textarea {
+  border: 3px solid #602fc8;
+  border-radius: 12px;
 }
 
 .contact-form__checkbox,
@@ -253,13 +266,13 @@
 .qualifications {
 }
 
-.qualifications__intro {
+.qualifications__title {
 }
 
 .qualifications__table {
 }
 
-.qualifications__title {
+.qualifications__table-title {
 }
 
 .qualifications__heading {
@@ -293,7 +306,7 @@
 .project-card__description {
 }
 
-.project-card__link {
+.project-card__contact-link {
 }
 
 /* 
@@ -306,10 +319,10 @@
 .ice-cream-panel__title {
 }
 
-.ice-cream-panel__options {
+.ice-cream-panel__option-list {
 }
 
-.ice-cream-panel__option {
+.ice-cream-panel__option-item {
 }
 
 .ice-cream-panel__action {
@@ -361,24 +374,24 @@
 
 /* Responsivitet, anpassa för mobil.*/
 @media (max-width: 700px) {
-  .header {
+  .site-header {
     grid-template-columns: 1fr;
   }
 
-  .nav {
+  .main-nav {
     grid-column: 1;
     grid-row: auto;
   }
 
-  .nav__list {
+  .main-nav__list {
     justify-content: flex-start;
   }
 
-  .about-me {
+  .profile {
     grid-template-columns: 1fr;
   }
 
-  .about-me__figure {
+  .profile__image {
     grid-column: 1;
     grid-row: auto;
     max-width: 400px;
