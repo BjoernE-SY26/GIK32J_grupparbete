@@ -6,9 +6,14 @@
 }
 :root {
   /*inställning för hela webbplatsen*/
-  font-family: Arial, Helvetica, sans-serif;
-  color: #333333;
-  background-color: #ffffff;
+  --color-headlines: #fff;
+  --color-secondary-headlines: #03055e9f;
+  --color-header-footer: #03045e;
+  --color-header-footer-text: #035d5eb3;
+  --color-text: #111;
+  --color-links: #999cf5;
+  --color-background-card: #03055e12;
+  --color-hover: #93c5fd;
 }
 
 #skip-link {
@@ -24,7 +29,13 @@
    HEADER
 */
 
- .site-header {
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  color: var(--color-text);
+}
+.site-header {
+  background-color: var(--color-header-footer);
   display: grid;
   grid-template-columns: 1fr auto;
   grid-template-rows: auto auto;
@@ -33,15 +44,14 @@
   row-gap: 0.5rem;
 
   padding: 1.5rem 5%;
-  background-color: #202b3a;
-  color: #ffffff;
 }
 
 .site-header__home-link {
-  color: #999cf5;
+  color: var(--color-links);
 }
 
 .site-header__title {
+  color: var(--color-headlines);
   grid-column: 1;
   grid-row: 1;
   margin: 0;
@@ -49,9 +59,9 @@
 }
 
 .site-header__intro {
+  color: var(--color-header-footer-text);
   grid-column: 1;
   grid-row: 2;
-
   margin: 0;
   max-width: 35rem;
   line-height: 1.5;
@@ -89,7 +99,7 @@
 }
 
 .main-nav__link:hover {
-  color: #93c5fd;
+  color: var(--color-hover);
 }
 
 .main-nav__link:focus-visible {
@@ -108,6 +118,7 @@
 */
 
 .profile {
+  background-color: var(--color-background-card);
   display: grid;
   grid-template-columns: 1fr 0.8fr;
   gap: 2rem;
@@ -116,12 +127,11 @@
   max-width: 1100px;
   margin: 3rem auto;
   padding: 2rem;
-
-  background-color: #f3f3f6;
   border-radius: 12px;
 }
 
 .profile__title {
+  color: var(--color-secondary-headlines);
   grid-column: 1;
   margin: 0 0 1rem;
 }
@@ -158,13 +168,15 @@
 
 .contact {
   max-width: 1200px;
-  margin: 3rem auto;
-  padding: 2rem;
+  margin: 1rem auto;
+  padding: 0.5rem;
+  border: 3px solid #03045e;
+  border-radius: 2rem;
 }
 
 .contact__title {
+  color: var(--color-text);
   margin-bottom: 1rem;
-  color: #202b3a;
 }
 
 .contact__description {
@@ -175,7 +187,6 @@
 .contact-form {
   display: flex;
   flex-direction: column;
-  gap: 1.5rem;
 }
 
 .contact__field {
@@ -192,15 +203,19 @@
 
 .contact-form__group-title {
   font-weight: bold;
-  color: #202b3a;
+  color: var(--color-text);
   padding: 0 0.5rem;
 }
 
 .contact-form__option {
 }
 .contact-form__label {
-  font-weight: 600;
-  color: #333333;
+  font-weight: bold;
+  color: var(--color-text);
+}
+.contact-form__description {
+  font-weight: bold;
+  color: var(--color-text);
 }
 
 .contact-form__label--hide {
@@ -232,7 +247,7 @@
 .contact-form__checkbox,
 .contact-form__radio {
   margin-right: 0.5rem;
-  accent-color: #3b82f6;
+  links--color-links-color: #3b82f6;
 }
 
 .contact-form__submit {
@@ -268,12 +283,14 @@
 }
 
 .qualifications__title {
+  color: var(--color-secondary-headlines);
 }
 
 .qualifications__table {
 }
 
 .qualifications__table-title {
+  color: var(--color-secondary-headlines);
 }
 
 .qualifications__heading {
@@ -296,9 +313,11 @@
 }
 
 .project-overview__intro {
+  color: var(--color-secondary-headlines);
 }
 
 .project-card {
+  background-color: var(--color-background-card);
 }
 
 .project-card__title {
@@ -318,6 +337,7 @@
 }
 
 .ice-cream-panel__title {
+  color: var(--color-secondary-headlines);
 }
 
 .ice-cream-panel__option-list {
@@ -343,12 +363,13 @@
 
 .site-footer {
   padding: 2rem 5%;
-  background-color: #202b3a;
-  color: #ffffff;
+  background-color: var(--color-header-footer);
+  color: var(--color-secondary-text);
   text-align: center;
 }
 
 .site-footer__description {
+  color: var(--color-headlines);
   margin: 0;
   line-height: 1.5;
 }
@@ -359,12 +380,12 @@
 }
 
 .site-footer__mail-link {
-  color: #999cf5;
+  color: var(--color-links);
   text-decoration: none;
 }
 
 .site-footer__mail-link:hover {
-  color: #e13b3b;
+  color: var(--color-hover);
   text-decoration: underline;
 }
 
