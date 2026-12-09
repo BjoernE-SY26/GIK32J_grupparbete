@@ -38,6 +38,7 @@
 }
 
 .site-header__home-link {
+  color: #999cf5;
 }
 
 .site-header__title {
@@ -357,13 +358,13 @@
   font-style: normal;
 }
 
-.side-footer__mail-link {
-  color: #93c5fd;
+.site-footer__mail-link {
+  color: #999cf5;
   text-decoration: none;
 }
 
 .site-footer__mail-link:hover {
-  color: #ffffff;
+  color: #e13b3b;
   text-decoration: underline;
 }
 
