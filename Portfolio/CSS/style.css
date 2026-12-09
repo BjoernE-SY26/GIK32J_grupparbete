@@ -360,6 +360,19 @@
 
 /* Responsivitet, anpassa för mobil.*/
 @media (max-width: 700px) {
+   .header{
+      grid-template-columns: 1fr;
+   }
+   
+   .nav{
+      grid-column: 1;
+      grid-row: auto;
+   }
+
+   .nav__list{
+      justify-content: flex-start;
+   }
+
    .about-me{
       grid-template-columns: 1fr;;
    }
