@@ -2,9 +2,11 @@
 *::before,
 *::after {
 }
+
 :root {
 }
 
+/* Skip-link */
 .skip-link {
   position: absolute;
   top: -100px;
@@ -14,10 +16,7 @@
 .skip-link:focus {
   top: 10px;
 }
-/* 
-   HEADER
-*/
-
+/* Header */
 .site-header {
 }
 
@@ -30,10 +29,7 @@
 .site-header__intro {
 }
 
-/* 
-   NAVIGATION
- */
-
+/* Navigation */
 .main-nav {
 }
 
@@ -41,16 +37,12 @@
 }
 
 .main-nav__item {
-  margin: 1rem;
 }
 
 .main-nav__link {
 }
 
-/* 
-   OM MIG
-*/
-
+/* Profil (index.html) */
 .profile {
 }
 
@@ -66,10 +58,7 @@
 .profile__caption {
 }
 
-/* 
-   KONTAKT
- */
-
+/* Kontakt och kontaktformulär (index.html) */
 .contact {
 }
 
@@ -77,19 +66,6 @@
 }
 
 .contact__description {
-}
-
-/* 
-   KONTAKTFORMULÄR
-*/
-.contact-form__error {
-  color: red;
-}
-
-.contact-form__error-summary {
-  border: 1px solid red;
-  padding: 1rem;
-  margin-bottom: 1rem;
 }
 
 .contact-form {
@@ -128,26 +104,23 @@
 .contact-form__feedback {
 }
 
-/* 
-   KOMPETENSER- html-sida – TABELL
-*/
-
+/* Kompetenser (kompetenser.html) */
 .qualifications {
 }
 
 .qualifications__intro {
 }
 
-.qualifications__overview {
+.qualifications__table {
 }
 
 .qualifications__title {
 }
 
-.qualifications__category {
+.qualifications__heading {
 }
 
-.qualifications__content {
+.qualifications__group {
 }
 
 .qualifications__list {
@@ -156,10 +129,7 @@
 .qualifications__item {
 }
 
-/* 
-   PROJEKT -html-sida
-*/
-
+/* Projekt (projekt.html) */
 .project-overview {
 }
 
@@ -178,10 +148,7 @@
 .project-card__link {
 }
 
-/* 
-   GLASS html-sida
-*/
-
+/* Glass (glass.html) */
 .ice-cream-panel {
 }
 
@@ -203,10 +170,7 @@
 .ice-cream-panel__feedback {
 }
 
-/* 
-   FOOTER
-*/
-
+/* Footer */
 .site-footer {
 }
 
