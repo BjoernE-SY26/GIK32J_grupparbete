@@ -51,35 +51,34 @@ body {
 
 .site-header__home-link {
 }
+.site-header {
+  background-color: var(--color-header-footer);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 5%;
+}
+
 .site-header__title {
   flex-basis: 100%;
   margin: 0;
   color: var(--color-headlines);
-  grid-column: 1;
-  grid-row: 1;
-  margin: 0;
-  font-size: 2rem;
 }
 
 .site-header__intro {
   color: var(--color-header-footer-text);
-  margin: 0;
-  grid-column: 1;
-  grid-row: 2;
-
-  margin: 0;
+  flex: 1;
   max-width: 35rem;
-  line-height: 1.5;
+  margin: 0;
 }
 
 /* 
-NAVIGATION
+NAVIGATION 
 */
 
 .main-nav {
-  margin-left: auto;
-  grid-column: 2;
-  grid-row: 1/3;
+  flex: 1;
 }
 
 .main-nav__list {
