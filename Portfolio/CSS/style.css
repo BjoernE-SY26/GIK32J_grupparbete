@@ -151,7 +151,7 @@
  */
 
 .contact {
-   max-width: 800px;
+   max-width: 1200PX;
    margin: 3rem auto;
    padding: 2rem;
 }
@@ -173,7 +173,7 @@
 .contact-form {
    display: flex;
    flex-direction: column;
-   gap: 0.5rem;
+   gap: 1.5rem;
 }
 
 .contact-form__fieldset {
@@ -221,17 +221,39 @@
 
 }
 
-.contact-form__title,
-.contact-form__checkbox {
-   margin-right: 0.5rem;
+.contact-form__title {
+   
+   
+}
+
+.contact-form__checkbox,
+.contact-form__radio {
+    margin-right: 0.5rem;
    accent-color: #3b82f6;
 }
 
-.contact-form__radio {
+.contact-form__submit {
+   padding: 0.85rem 1.5rem;
+   background-color: #202B3A;
+   color:#FFFFFF;
+
+   border: none;
+   border-radius: 6px;
+
+   font-size: 1rem;
+   font-weight: bold;
+   cursor: pointer; 
 }
 
-.contact-form__submit {
+.contact-form__submit:hover {
+   background-color: #3b82f6;
 }
+
+.contact-form__submit:hover {
+   outline: 3px solid #3b82f6;
+   outline-offset: 3px;
+}
+
 
 .contact-form__answer {
 }
