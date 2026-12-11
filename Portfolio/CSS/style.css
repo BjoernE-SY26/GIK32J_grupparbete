@@ -328,7 +328,7 @@ body {
   background-color: var(--color-background-card);
   padding: var(--space-medium);
   border: var(--color-header-footer) 1px solid;
-  border-radius: 3px;
+  border-radius: 5px;
   max-width: 65ch;
 }
 
@@ -406,24 +406,24 @@ body {
 
 /* Responsivitet, anpassa för mobil.*/
 @media (max-width: 700px) {
-  .header {
+  .site-header {
     grid-template-columns: 1fr;
   }
 
-  .nav {
+  .main-nav {
     grid-column: 1;
     grid-row: auto;
   }
 
-  .nav__list {
+  .main-nav__list {
     justify-content: flex-start;
   }
 
-  .about-me {
+  .profile {
     grid-template-columns: 1fr;
   }
 
-  .about-me__figure {
+  .profile__image {
     grid-column: 1;
     grid-row: auto;
     max-width: 400px;
