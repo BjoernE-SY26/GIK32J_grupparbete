@@ -149,8 +149,7 @@ body {
 
 .profile__image {
   grid-column: 2;
-  grid-row: 1 / span 4;
-
+  grid-row: 1 / 4;
   margin: 0;
   width: 100%;
 }
@@ -317,7 +316,7 @@ body {
 
 .project-overview {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
   justify-content: space-between;
   width: min(100% - 2rem, 70 rem);
   margin-inline: auto;
