@@ -40,17 +40,13 @@ body {
   color: var(--color-text);
 }
 
-.site-header {
-  background-color: var(--color-header-footer);
+.site-header__home-link {
+  color: var(--color-links);
   display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  padding: 1.5rem 5%;
+  justify-content: flex-end;
+  margin-left: auto;
 }
 
-.site-header__home-link {
-}
 .site-header {
   background-color: var(--color-header-footer);
   display: flex;
@@ -122,6 +118,7 @@ NAVIGATION
 .main-nav__link:focus-visible {
   outline: 2px solid #ffffff;
   outline-offset: 4px;
+}
 .main-nav__link:focus-visible {
   outline: 2px solid #ffffff;
   outline-offset: 4px;
@@ -388,7 +385,7 @@ NAVIGATION
 
 .site-footer {
   padding: 2rem 5%;
-  background-color: #202b3a;
+  background-color: var(--color-header-footer);
   color: #ffffff;
   text-align: center;
 }
