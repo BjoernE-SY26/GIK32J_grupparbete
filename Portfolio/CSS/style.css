@@ -449,3 +449,9 @@ NAVIGATION
     margin-inline: auto;
   }
 }
+
+@media (min-width: 1024px) {
+  .main-nav__list {
+    justify-content: flex-end;
+  }
+}
