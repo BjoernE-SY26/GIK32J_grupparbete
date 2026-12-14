@@ -3,6 +3,7 @@
 *::after {
   /* gör så att webbläsaren räknar ut storleken (inkludera padding och border i elementets angivna bredd*/
   box-sizing: border-box;
+  width: min (100% -2rem, 70rem);
 }
 :root {
   /*inställning för hela webbplatsen*/
@@ -328,11 +329,11 @@ NAVIGATION
 
 .project-overview {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  justify-content: space-between;
+  grid-template-rows: 1fr 1fr;
   width: min(100% - 2rem, 70 rem);
   margin-inline: auto;
   margin-bottom: var(--space-large);
+  gap: 1rem;
 }
 
 .project-card {
@@ -416,7 +417,7 @@ NAVIGATION
 }
 
 /* Responsivitet, anpassa för mobil.*/
-@media (max-width: 700px) {
+@media (min-width: 600px) {
   .site-header {
     grid-template-columns: 1fr;
   }
@@ -439,5 +440,13 @@ NAVIGATION
     grid-row: auto;
     max-width: 400px;
     margin: 0 auto;
+  }
+
+  .project-overview {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-content: space-between;
+    width: min(100% - 2rem, 70 rem);
+    margin-inline: auto;
   }
 }
