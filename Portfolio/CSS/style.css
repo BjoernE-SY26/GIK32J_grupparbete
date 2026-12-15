@@ -47,7 +47,10 @@ body {
   justify-content: flex-end;
   margin-left: auto;
 }
-
+.site-header__home-link:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
 .site-header {
   background-color: var(--color-header-footer);
   display: flex;
@@ -402,9 +405,11 @@ NAVIGATION
 */
 
 .ice-cream-panel {
+  display: grid;
 }
 
 .ice-cream-panel__title {
+  color: var(--color-secondary-headlines);
 }
 
 .ice-cream-panel__options {
@@ -445,8 +450,8 @@ NAVIGATION
   font-style: normal;
 }
 
-.side-footer__mail-link {
-  color: #9e0901;
+.site-footer__mail-link {
+  color: var(--color-links);
   text-decoration: none;
 }
 
@@ -493,19 +498,29 @@ NAVIGATION
     margin-bottom: var(--space-xl);
   }
 
-  .qualifications {
-    max-width: 900px;
-    margin-inline: auto;
-  }
-
   .qualifications__heading,
   .qualifications__group {
     padding: var(--space-medium);
+  }
+
+  .ice-cream-panel {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-content: space-between;
+    width: min(100% - 2rem, 70 rem);
+    margin-inline: auto;
+    margin-bottom: var(--space-xl);
+  }
+  .ice-cream-panel__action {
   }
 }
 
 @media (min-width: 1024px) {
   .main-nav__list {
     justify-content: flex-end;
+  }
+  .qualifications {
+    max-width: 900px;
+    margin-inline: auto;
   }
 }
