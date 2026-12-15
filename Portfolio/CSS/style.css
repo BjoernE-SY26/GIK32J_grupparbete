@@ -84,11 +84,6 @@ NAVIGATION
   align-items: center;
   flex-wrap: wrap;
   gap: 1.25rem;
-  display: flex;
-  justify-content: flex-end;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 1.25rem;
 
   list-style: none;
   margin: 0;
