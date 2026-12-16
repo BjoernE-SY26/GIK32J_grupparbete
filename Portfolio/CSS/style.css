@@ -436,9 +436,9 @@ NAVIGATION
 
 .ice-cream-panel__action {
   display: inline-block;
-  width: 100%;
-  max-width: 25rem;
-  border-radius: 8px;
+
+  max-width: 7rem;
+  border-radius: 16px;
   padding: 0.8rem;
   background-color: var(--color-header-footer);
   color: var(--color-header-footer-text);
