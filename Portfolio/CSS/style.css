@@ -316,8 +316,15 @@ NAVIGATION
   font-weight: bold;
   margin-bottom: var(--space-medium);
 }
+
+.qualifications__table-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
 .qualifications__table {
   width: 100%;
+  min-width: 500px;
   table-layout: auto;
   border-collapse: collapse;
 }
