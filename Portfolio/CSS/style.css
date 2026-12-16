@@ -278,6 +278,12 @@ NAVIGATION
   cursor: pointer;
 }
 
+.contact-form__description {
+}
+
+.contact-form__input--textarea {
+}
+
 .contact-form__submit:hover {
   background-color: #3b82f6;
 }
@@ -312,7 +318,7 @@ NAVIGATION
 }
 .qualifications__table {
   width: 100%;
-  table-layout: fixed;
+  table-layout: auto;
   border-collapse: collapse;
 }
 .qualifications__heading {
@@ -321,7 +327,6 @@ NAVIGATION
 }
 .qualifications__heading,
 .qualifications__group {
-  width: 33.333%;
   padding: var(--space-small);
   text-align: left;
   vertical-align: top;
