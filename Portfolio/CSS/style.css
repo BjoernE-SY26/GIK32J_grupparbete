@@ -21,7 +21,7 @@
   --space-large: 2rem;
   --space-xl: 5rem;
 }
-
+/* Skip-link kod för att få den osynlig för anävndaren*/
 #skip-link {
   position: absolute;
   top: -100px;
@@ -35,7 +35,7 @@
    HEADER
 */
 body {
-  width: min(100% -2rem, 70rem);
+  width: min(100% - 2rem, 70rem);
   margin-inline: auto;
   font-family: Arial, Helvetica, sans-serif;
   font-size: 1rem;
@@ -49,7 +49,7 @@ body {
   margin-left: auto;
 }
 .site-header__home-link:hover {
-  color: #ffffff;
+  color: var(--color-hover);
   text-decoration: underline;
 }
 .site-header {
@@ -102,23 +102,15 @@ NAVIGATION
 }
 
 .main-nav__link {
-  color: #ffffff;
-  text-decoration: none;
-  font-weight: bold;
-  color: #ffffff;
+  color: var(--color-links);
   text-decoration: none;
   font-weight: bold;
 }
 
 .main-nav__link:hover {
-  color: #93c5fd;
-  color: #93c5fd;
+  color: var(--color-links);
 }
 
-.main-nav__link:focus-visible {
-  outline: 2px solid #ffffff;
-  outline-offset: 4px;
-}
 .main-nav__link:focus-visible {
   outline: 2px solid #ffffff;
   outline-offset: 4px;
@@ -262,7 +254,7 @@ NAVIGATION
 .contact-form__checkbox,
 .contact-form__radio {
   margin-right: 0.5rem;
-  links--color-links-color: #3b82f6;
+  links--color: var(--color-links);
 }
 
 .contact-form__submit {
@@ -285,11 +277,7 @@ NAVIGATION
 }
 
 .contact-form__submit:hover {
-  background-color: #3b82f6;
-}
-
-.contact-form__submit:hover {
-  outline: 3px solid #3b82f6;
+  outline: 3px solid var(--color-hover);
   outline-offset: 3px;
 }
 
@@ -363,7 +351,7 @@ NAVIGATION
   display: grid;
   grid-template-rows: 1fr 1fr;
   justify-content: space-between;
-  width: min(100% - 2rem, 70 rem);
+  width: min(100% - 2rem, 70rem);
   margin-inline: auto;
   margin-bottom: var(--space-small);
   gap: var(--space-medium);
@@ -374,7 +362,7 @@ NAVIGATION
   padding: var(--space-medium);
   border: var(--color-header-footer) 3px solid;
   border-radius: 8px;
-  max-width: 65ch;
+  max-width: 90ch;
 
   display: flex;
   flex-direction: column;
@@ -492,11 +480,11 @@ NAVIGATION
 
 .site-footer__mail-link:focus-visible {
   outline: 2px solid #ffffff;
-  outline-offset: 4x;
+  outline-offset: 4px;
 }
 
 /* Responsivitet, anpassa för mobil.*/
-@media (min-width: 600px) {
+@media (min-width: 768px) {
   .site-header {
   }
 
@@ -523,7 +511,7 @@ NAVIGATION
     display: grid;
     grid-template-columns: 1fr 1fr;
     justify-content: space-between;
-    width: min(100% - 2rem, 70 rem);
+    width: min(100% - 2rem, 70rem);
     margin-inline: auto;
     margin-bottom: var(--space-xl);
   }
@@ -543,7 +531,7 @@ NAVIGATION
   }
 }
 
-@media (min-width: 1024px) {
+@media (min-width: 1280px) {
   .main-nav__list {
     justify-content: flex-end;
   }
