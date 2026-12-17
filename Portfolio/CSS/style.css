@@ -352,8 +352,8 @@ NAVIGATION
   border-radius: 8px;
   max-width: 90ch;
 
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: 1fr;
 }
 
 .project-card__title {
