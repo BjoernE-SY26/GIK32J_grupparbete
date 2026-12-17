@@ -37,7 +37,6 @@
 body {
   width: min(100% - 2rem, 70rem);
   margin-inline: auto;
-  margin: 0 auto;
   font-family: Arial, Helvetica, sans-serif;
   font-size: 1rem;
   color: var(--color-text);
@@ -57,6 +56,7 @@ body {
   color: var(--color-hover);
   text-decoration: underline;
 }
+
 .site-header {
   width: 100vw;
   margin-left: calc(50% - 50vw);
@@ -70,7 +70,7 @@ body {
 
 .site-header__title {
   flex-basis: 100%;
-  margin: 0;
+  margin: var(--space-none);
   color: var(--color-headlines);
 }
 
@@ -78,7 +78,7 @@ body {
   color: var(--color-header-footer-text);
   flex: 1;
   max-width: 65ch;
-  margin: 0;
+  margin: var(--space-none);
 }
 
 /* 
@@ -97,15 +97,13 @@ NAVIGATION
   gap: 1.25rem;
 
   list-style: none;
-  margin: 0;
-  padding: 0;
+  margin: var(--space-none);
+  padding: var(--space-none);
   list-style: none;
-  margin: 0;
-  padding: 0;
 }
 
 .main-nav__item {
-  margin: 0;
+  margin: var(--space-none);
 }
 
 .main-nav__link {
@@ -127,6 +125,8 @@ NAVIGATION
   display: grid;
   grid-template-rows: auto auto;
   gap: var(--space-large);
+  min-width: 0;
+  width: 100%;
 }
 
 /* 
@@ -148,19 +148,19 @@ NAVIGATION
 
 .profile__title {
   grid-column: 1;
-  margin: 0 0 1rem;
+  margin-bottom: var(--space-medium);
 }
 
 .profile__description {
   grid-column: 1;
-  margin: 0 0 1rem;
+  margin-bottom: var(--space-medium);
   line-height: 1.6;
 }
 
 .profile__image {
   grid-column: 1;
   grid-row: auto;
-  margin: 0;
+  margin: var(--space-none);
   width: 100%;
 }
 
@@ -206,11 +206,11 @@ NAVIGATION
 }
 
 .contact-form__field {
-  margin: 0;
+  margin: var(--space-none);
 }
 
 .contact__field {
-  margin: 0;
+  margin: var(--space-none);
 }
 
 .contact-form__group {
@@ -226,16 +226,16 @@ NAVIGATION
 .contact-form__group-title {
   font-weight: bold;
   color: #202b3a;
-  margin: 0;
+  margin: var(--space-none);
 }
 
 .contact-form__option {
-  margin: 0;
+  margin: var(--space-none);
 }
 .contact-form__label {
   font-weight: 600;
   color: #333333;
-  margin: 0;
+  margin: var(--space-none);
 }
 
 .contact-form__input {
@@ -284,7 +284,8 @@ NAVIGATION
 */
 
 .qualifications {
-  width: min(100% - 1rem, 70rem);
+  width: min(100%, 70rem);
+  min-width: 0;
   margin-inline: auto;
   margin-bottom: var(--space-large);
 }
@@ -302,6 +303,7 @@ NAVIGATION
 
 .qualifications__table-container {
   width: 100%;
+  min-width: 0;
   overflow-x: auto;
 }
 
@@ -455,12 +457,12 @@ NAVIGATION
   margin-left: calc(50% - 50vw);
   padding: 2rem 5%;
   background-color: var(--color-header-footer);
-  color: #ffffff;
+  color: var(--color-header-footer-text);
   text-align: center;
 }
 
 .site-footer__description {
-  margin: 0;
+  margin: var(--space-none);
   line-height: 1.5;
 }
 
@@ -475,7 +477,7 @@ NAVIGATION
 }
 
 .site-footer__mail-link:hover {
-  color: #ffffff;
+  color: var(--color-header-footer-text);
   text-decoration: underline;
 }
 
