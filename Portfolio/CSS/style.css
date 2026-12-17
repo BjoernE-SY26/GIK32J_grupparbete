@@ -383,6 +383,7 @@ NAVIGATION
   cursor: pointer;
   font-size: 0.7rem;
   align-self: start;
+  justify-self: start;
   margin-top: auto;
 }
 
